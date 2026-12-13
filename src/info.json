@@ -1,0 +1,13 @@
+{
+  "id": "plugin.com.local.youdaodict",
+  "plugin_type": "translate",
+  "icon": "dict.svg",
+  "display": "有道词典（中英）",
+  "homepage": "https://www.youdao.com/",
+  "needs": [],
+  "language": {
+    "auto": "auto",
+    "zh_cn": "zh-CHS",
+    "en": "en"
+  }
+}
